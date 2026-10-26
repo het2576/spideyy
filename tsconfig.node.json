@@ -1,0 +1,54 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": [
+      "ES2023"
+    ],
+    "types": [
+      "node"
+    ],
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "paths": {
+      "@core/*": [
+        "./src/core/*"
+      ],
+      "@db/*": [
+        "./src/db/*"
+      ],
+      "@agent/*": [
+        "./src/agent/*"
+      ]
+    }
+  },
+  "include": [
+    "electron/**/*.ts",
+    "src/core/**/*.ts",
+    "src/db/**/*.ts",
+    "src/agent/**/*.ts",
+    "src/voice/**/*.ts",
+    "src/content/**/*.ts",
+    "src/drafts/**/*.ts",
+    "src/shared/**/*.ts",
+    "scripts/**/*.ts",
+    "tests/**/*.ts",
+    "electron.vite.config.ts",
+    "vitest.config.ts",
+    "eslint.config.js",
+    "src/ui/pet/spidey-art.ts"
+  ],
+  "exclude": [
+    "src/voice/recorder.ts",
+    "tests/ui/**"
+  ]
+}

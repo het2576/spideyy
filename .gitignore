@@ -1,0 +1,49 @@
+node_modules
+out
+dist
+release
+coverage
+.DS_Store
+*.log
+
+# Secrets (never commit)
+.env
+.env.local
+.env.*.local
+
+# Local app data dumps
+data/
+*.db
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Build caches
+.vite
+.eslintcache
+*.tsbuildinfo
+
+# Editor and coding-agent setup, local only
+.vscode/
+.idea/
+.agents/
+.claude/
+CLAUDE.md
+AGENTS.md
+skills-lock.json
+
+# Early mascot sketches, superseded by resources/pets
+docs/design/
+
+# Personal voice clips, never committed
+spidey_vp/
+
+# Personal skins and recolors (character IP), never committed
+scripts/personal/
+__pycache__/
+
+# Demo recordings and video renders, never committed
+*.mp4
+*.mov
+*.webm

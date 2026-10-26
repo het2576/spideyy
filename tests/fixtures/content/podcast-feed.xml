@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+ <channel>
+  <title>Latent Space Test Pod</title>
+  <link>https://example.com/pod</link>
+  <item>
+   <title>Evals are all you need</title>
+   <link>https://example.com/pod/evals</link>
+   <guid isPermaLink="false">pod-ep-101</guid>
+   <pubDate>Tue, 20 Oct 2026 08:00:00 GMT</pubDate>
+   <enclosure url="https://example.com/pod/evals.mp3" type="audio/mpeg" length="1"/>
+   <itunes:duration>1:02:30</itunes:duration>
+  </item>
+  <item>
+   <title>Small models, big wins</title>
+   <guid>https://example.com/pod/small</guid>
+   <pubDate>Mon, 12 Oct 2026 08:00:00 GMT</pubDate>
+   <itunes:duration>754</itunes:duration>
+  </item>
+  <item>
+   <title>Quick take: MCP in practice</title>
+   <link>https://example.com/pod/mcp</link>
+   <pubDate>Fri, 09 Oct 2026 08:00:00 GMT</pubDate>
+   <itunes:duration>14:10</itunes:duration>
+  </item>
+ </channel>
+</rss>

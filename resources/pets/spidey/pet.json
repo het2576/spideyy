@@ -1,0 +1,6 @@
+{
+  "id": "spidey",
+  "displayName": "Spidey",
+  "description": "A round little spider-bot who keeps track of what is next and tells you when to rest.",
+  "spritesheetPath": "spritesheet.png"
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA"/>
+ <id>yt:channel:sBjURrPoezykLs9EqgamOA</id>
+ <yt:channelId>sBjURrPoezykLs9EqgamOA</yt:channelId>
+ <title>Fireship</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCsBjURrPoezykLs9EqgamOA"/>
+ <author>
+  <name>Fireship</name>
+  <uri>https://www.youtube.com/channel/UCsBjURrPoezykLs9EqgamOA</uri>
+ </author>
+ <published>2017-04-07T21:20:24+00:00</published>
+ <entry>
+  <id>yt:video:b2tjnxX8IHU</id>
+  <yt:videoId>b2tjnxX8IHU</yt:videoId>
+  <yt:channelId>UCsBjURrPoezykLs9EqgamOA</yt:channelId>
+  <title>Did Google just dethrone OpenAI &amp; Anthropic?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=b2tjnxX8IHU"/>
+  <author><name>Fireship</name></author>
+  <published>2026-10-21T17:00:06+00:00</published>
+  <updated>2026-10-21T18:00:00+00:00</updated>
+  <media:group>
+   <media:title>Did Google just dethrone OpenAI &amp; Anthropic?</media:title>
+   <media:description>A short look at the new model.</media:description>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:l3L_lETiSzc</id>
+  <yt:videoId>l3L_lETiSzc</yt:videoId>
+  <yt:channelId>UCsBjURrPoezykLs9EqgamOA</yt:channelId>
+  <title><![CDATA[The runtime wars are over... and Node won]]></title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=l3L_lETiSzc"/>
+  <author><name>Fireship</name></author>
+  <published>2026-10-18T16:30:00+00:00</published>
+ </entry>
+</feed>
