@@ -25,6 +25,15 @@ export const SETTINGS_KEYS: Record<keyof Settings, string> = {
   timeZone: 'time_zone'
 }
 
+/** The Mac's own timezone, so deadlines and the day's reset follow where the user lives. */
+export function systemTimeZone(): string {
+  try {
+    return Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC'
+  } catch {
+    return 'UTC'
+  }
+}
+
 /** Defaults from the end of PRD section 7, plus time_zone. */
 export const SETTINGS_DEFAULTS: Record<string, string> = {
   idle_threshold_min: '10',
@@ -65,7 +74,7 @@ export const SETTINGS_DEFAULTS: Record<string, string> = {
   show_over_fullscreen: 'off',
   pet: 'noir-webling-red',
   pet_roam: 'on',
-  time_zone: 'Asia/Kolkata'
+  time_zone: systemTimeZone()
 }
 
 /** Runtime keys that are not settings defaults but live in the same table. */

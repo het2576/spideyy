@@ -28,7 +28,8 @@
     "pet:spiderman": "electron-vite build && node out/main/skin-spiderman.js",
     "app:pack": "npm run build && electron-builder --mac dir --arm64",
     "app:install": "bash scripts/install-mac.sh",
-    "app:cert": "bash scripts/make-signing-cert.sh"
+    "app:cert": "bash scripts/make-signing-cert.sh",
+    "app:release": "npm run build && electron-builder --mac dmg zip --arm64 --publish never"
   },
   "dependencies": {
     "@electron-toolkit/preload": "^3.0.2",
@@ -163,7 +164,13 @@
     "mac": {
       "target": [
         {
-          "target": "dir",
+          "target": "dmg",
+          "arch": [
+            "arm64"
+          ]
+        },
+        {
+          "target": "zip",
           "arch": [
             "arm64"
           ]
@@ -177,11 +184,15 @@
         "LSUIElement": true,
         "NSMicrophoneUsageDescription": "Spidey listens only while you hold the mic button or press the talk hotkey, to turn what you say into text.",
         "NSAppleEventsUsageDescription": "Spidey opens links you ask for in your browser."
-      }
+      },
+      "artifactName": "Spidey-${version}-mac-${arch}.${ext}"
     },
     "electronLanguages": [
       "en",
       "en-GB"
-    ]
+    ],
+    "dmg": {
+      "title": "Spidey ${version}"
+    }
   }
 }

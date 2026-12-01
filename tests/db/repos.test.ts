@@ -3,7 +3,7 @@
 
 import { beforeEach, describe, expect, it } from 'vitest'
 import { migrate, openDatabase } from '../../src/db/index'
-import { bumpLearnRotation, ensureSettingsDefaults, readSettings, setSetting } from '../../src/db/settings'
+import { bumpLearnRotation, ensureSettingsDefaults, readSettings, setSetting, systemTimeZone } from '../../src/db/settings'
 import * as content from '../../src/db/repos/content'
 import * as learning from '../../src/db/repos/learning'
 import * as quotas from '../../src/db/repos/quotas'
@@ -64,7 +64,7 @@ describe('schema and settings', () => {
     expect(settings.idleThresholdMin).toBe(10)
     expect(settings.sleepStart).toBe('02:30')
     expect(settings.shortVideoMaxMin).toBe(15)
-    expect(settings.timeZone).toBe('Asia/Kolkata')
+    expect(settings.timeZone).toBe(systemTimeZone())
     expect(ensureSettingsDefaults(db)).toBe(0)
   })
 

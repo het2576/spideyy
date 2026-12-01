@@ -65,7 +65,25 @@ electron/     windows, tray, hotkey, scheduler loop, IPC
 
 The full deep dive, with diagrams, trade-offs and the problems hit along the way, is in [`docs/architecture.md`](docs/architecture.md). The original spec is [`prd.md`](prd.md).
 
-## Run it
+## Download
+
+For Macs with Apple Silicon (M1 or newer).
+
+1. Download `Spidey-1.0.0-mac-arm64.dmg` from the [latest release](https://github.com/het2576/spideyy/releases/latest).
+2. Open it and drag **Spidey** into **Applications**.
+3. Spidey isn't signed with a paid Apple developer account, so macOS blocks it the first time. Run this once in Terminal:
+
+   ```bash
+   xattr -dr com.apple.quarantine /Applications/Spidey.app
+   ```
+
+   Or open it, then go to System Settings, Privacy & Security, and click **Open Anyway**.
+4. Open Spidey. The pet appears above your Dock and an icon shows up in the menu bar.
+5. Click the pet, go to **Settings**, **Brain**, and paste a free [Gemini API key](https://aistudio.google.com/apikey) (or a Groq key). It's stored in your macOS Keychain.
+
+That's it. Spidey opens by itself after every login from then on. The first spoken reply takes a moment while the voice model downloads once. To talk to it, install whisper.cpp as shown in [Voice](#voice).
+
+## Run from source
 
 Needs macOS on Apple Silicon and Node 22.
 
@@ -74,6 +92,8 @@ npm install
 cp .env.example .env        # add GEMINI_API_KEY (or GROQ_API_KEY)
 npm run dev
 ```
+
+`npm run app:release` builds the `.dmg` and `.zip` into `dist/`.
 
 ### Install it so it opens at login
 
