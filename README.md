@@ -8,6 +8,8 @@ You click it, or hold Option+Space and talk. It picks the one thing worth doing 
 
 I built it for myself because I kept losing whole afternoons deciding what to work on.
 
+**[⬇ Download Spidey v1.0.0 for Mac](https://github.com/het2576/spideyy/releases/download/v1.0.0/Spidey-1.0.0-mac-arm64.dmg)** (Apple Silicon, 137 MB) · [All releases](https://github.com/het2576/spideyy/releases) · [Install steps](#download)
+
 ## What it does
 
 - **Tells you what's next.** One task, not a dashboard. Deadlines first, then what you marked important, then the oldest thing you've been avoiding.
@@ -69,7 +71,7 @@ The full deep dive, with diagrams, trade-offs and the problems hit along the way
 
 For Macs with Apple Silicon (M1 or newer).
 
-1. Download `Spidey-1.0.0-mac-arm64.dmg` from the [latest release](https://github.com/het2576/spideyy/releases/latest).
+1. Download [`Spidey-1.0.0-mac-arm64.dmg`](https://github.com/het2576/spideyy/releases/download/v1.0.0/Spidey-1.0.0-mac-arm64.dmg) (or the `.zip`) from the [latest release](https://github.com/het2576/spideyy/releases/latest).
 2. Open it and drag **Spidey** into **Applications**.
 3. Spidey isn't signed with a paid Apple developer account, so macOS blocks it the first time. Run this once in Terminal:
 
