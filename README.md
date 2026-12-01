@@ -81,7 +81,9 @@ For Macs with Apple Silicon (M1 or newer).
 4. Open Spidey. The pet appears above your Dock and an icon shows up in the menu bar.
 5. Click the pet, go to **Settings**, **Brain**, and paste a free [Gemini API key](https://aistudio.google.com/apikey) (or a Groq key). It's stored in your macOS Keychain.
 
-That's it. Spidey opens by itself after every login from then on. The first spoken reply takes a moment while the voice model downloads once. To talk to it, install whisper.cpp as shown in [Voice](#voice).
+That's it. Spidey opens by itself after every login from then on.
+
+Spidey speaks out of the box (free Kokoro voice, or your own Fish Audio voice). To talk to it with the mic, install whisper.cpp (free, runs locally) or add a Sarvam key in Settings, Voice. Typing in chat works with no setup. The first spoken reply takes a moment while the voice model downloads once.
 
 ## Run from source
 
@@ -112,7 +114,14 @@ rm -rf ~/Applications/Spidey.app ~/Library/LaunchAgents/com.het.spidey.plist
 
 ### Voice
 
-Speech to text runs locally with whisper.cpp. Install `whisper-cli` and a model:
+Voice is two separate jobs:
+
+| Job | Default | Other options |
+|---|---|---|
+| **Speaking** (Spidey's voice) | Kokoro: free, runs on your Mac, no key | Fish Audio (custom voice per character), Sarvam, macOS `say` |
+| **Listening** (your voice to text) | whisper.cpp: free, runs on your Mac | Sarvam (cloud, good with Hinglish) |
+
+Spidey talks with no setup. To talk back with the mic, install `whisper-cli` and a model:
 
 ```bash
 brew install whisper-cpp
@@ -121,7 +130,7 @@ curl -L -o ~/models/ggml-small-q5_1.bin \
   https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small-q5_1.bin
 ```
 
-Spidey finds the model in `~/models` by itself. Speech out uses Kokoro by default, which is free and runs on your Mac. For a custom voice per character, add a Fish Audio key and voice id in Settings, Voice. Everything else is in [`docs/voice-setup.md`](docs/voice-setup.md).
+Spidey finds the model in `~/models` by itself. Or skip whisper and add a Sarvam key in Settings, Voice. For a custom voice per character, add a Fish Audio key and voice id there too. Everything else is in [`docs/voice-setup.md`](docs/voice-setup.md).
 
 ### Pets
 
